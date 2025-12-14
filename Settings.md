@@ -249,3 +249,8 @@ For most sites, we recommend:
 - Ensure you saved the Permissions section
 - Check that the user role actually has the capabilities assigned
 - Some plugins may override WordPress capabilities
+
+
+
+
+
